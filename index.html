@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Alejandro Brand — IAM &amp; Workday Security Analyst</title>
-  <meta name="description" content="Identity and Access Management (IAM) and Workday Security Analyst with 8+ years of enterprise IT experience across higher education, healthcare IT (Oracle Health / Cerner EHR), and global enterprise environments.">
+  <title>Alejandro Brand — Workday Security &amp; IAM Analyst</title>
+  <meta name="description" content="Workday Security and IAM Analyst with 8+ years in enterprise IT (2+ years focused on Workday Security Administration and RBAC governance) across higher education, healthcare IT, and global enterprise environments.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,13 +16,12 @@
       <a class="brand" href="#top">Alejandro Brand</a>
       <nav aria-label="Primary navigation">
         <ul class="nav-list">
-          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#playbooks">Playbooks</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <a class="btn btn-primary btn-sm" href="assets/Alejandro_Brand_Resume_Revised.docx" download>Resume (.docx)</a>
     </div>
   </header>
 
@@ -30,90 +29,75 @@
     <section id="top" class="hero container">
       <p class="eyebrow">Miami, FL &middot; Open to Remote &middot; Bilingual (English &amp; Spanish)</p>
       <h1>Alejandro Brand</h1>
-      <p class="hero-role">Identity &amp; Access Management (IAM) &amp; Workday Security Analyst</p>
+      <p class="hero-role">Workday Security &amp; IAM Analyst</p>
       <p class="hero-summary">
-        Enterprise IT and identity specialist with 8+ years of experience across higher education, healthcare IT
-        (Oracle Health / Cerner EHR), and global enterprise environments. Focused on Workday Security Administration,
-        Role-Based Access Control (RBAC), Principle of Least Privilege audits, Okta SSO, Active Directory, and
-        HIPAA-aligned access governance.
+        8+ years in enterprise IT&mdash;including 2+ years focused on Workday Security Administration, RBAC, and access
+        governance&mdash;across higher education, healthcare IT (Oracle Health / Cerner EHR), and global enterprise
+        environments. Specialized in Principle of Least Privilege, Segregation of Duties (SoD), Okta SSO, Active
+        Directory, and HIPAA-aligned access controls.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="assets/Alejandro_Brand_Resume_Revised.docx" download>Download IAM Resume (.docx)</a>
-        <a class="btn btn-secondary" href="assets/Alejandro_Brand_Resume_IAM_OracleHealth.docx" download>Healthcare / Oracle Health Resume</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/alexjbrand/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn btn-ghost" href="https://github.com/alejandro-brand" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="btn btn-ghost" href="mailto:alexjbrand1@gmail.com">Email Me</a>
+        <a class="btn btn-primary" href="assets/Alejandro_Brand_IAM_Resume.pdf" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/alexjbrand/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <button type="button" class="btn btn-ghost" id="copy-email-btn" data-email="alexjbrand1@gmail.com">Copy Email</button>
       </div>
     </section>
 
-    <section class="metrics container" aria-label="Career highlights">
-      <dl class="metrics-grid">
-        <div class="metric-card">
-          <dt>Enterprise IT &amp; IAM</dt>
+    <section class="highlights container" aria-label="Core focus areas">
+      <dl class="highlights-grid">
+        <div class="highlight-card">
+          <dt>Workday Security &amp; RBAC</dt>
+          <dd>2+ Years</dd>
+          <p class="highlight-note">Security groups, SoD reviews, and bi-annual sandbox release validation</p>
+        </div>
+        <div class="highlight-card">
+          <dt>Enterprise IT &amp; Identity Ops</dt>
           <dd>8+ Years</dd>
+          <p class="highlight-note">Active Directory, Okta SSO, MFA, ServiceNow ITSM, and Tier 2 escalations</p>
         </div>
-        <div class="metric-card">
-          <dt>Tier 2 ITSM SLA</dt>
-          <dd>99.2%</dd>
-        </div>
-        <div class="metric-card">
-          <dt>Monthly Role Audits</dt>
-          <dd>200+</dd>
-        </div>
-        <div class="metric-card">
-          <dt>Languages</dt>
-          <dd>EN / ES</dd>
+        <div class="highlight-card">
+          <dt>Regulated Environments</dt>
+          <dd>Higher Ed &amp; Healthcare</dd>
+          <p class="highlight-note">HIPAA privacy controls, Least Privilege audits, and clinical data integrity</p>
         </div>
       </dl>
     </section>
 
-    <section id="case-studies" class="section container" aria-labelledby="case-studies-heading">
+    <section id="playbooks" class="section container" aria-labelledby="playbooks-heading">
       <div class="section-head">
-        <h2 id="case-studies-heading">Selected IAM &amp; Governance Work</h2>
-        <p class="section-sub">Sanitized operational examples showing how I approach access control, audits, and identity integrity.</p>
+        <h2 id="playbooks-heading">Operational Playbooks</h2>
+        <p class="section-sub">How I structure access governance, validation, and identity troubleshooting in production.</p>
       </div>
 
-      <div class="accordion-group">
-        <details name="case-studies" open>
-          <summary>Workday RBAC, Least Privilege &amp; Segregation of Duties (SoD) Governance</summary>
-          <div class="details-body">
-            <p><strong>Context:</strong> Supporting faculty and staff access across HR and financial modules in a large higher-education Workday tenant.</p>
-            <ul>
-              <li><strong>Access Evaluation:</strong> Review 50+ weekly provisioning and permission requests via ServiceNow ITSM, mapping role assignments to approved Workday Security groups under Principle of Least Privilege.</li>
-              <li><strong>Recurring Audits &amp; De-provisioning:</strong> Execute 200+ monthly role reviews, updates, and de-provisioning actions to mitigate cross-domain exposure and support Segregation of Duties (SoD) compliance.</li>
-              <li><strong>Release Validation:</strong> Perform sandbox security regression testing ahead of bi-annual Workday releases to verify policy behavior prior to production cutover.</li>
-            </ul>
-          </div>
-        </details>
+      <div class="playbook-grid">
+        <article class="playbook-card">
+          <p class="playbook-kicker">Workforce IAM &middot; Higher Education</p>
+          <h3>Workday Access Governance, SoD &amp; Release Validation</h3>
+          <ol class="playbook-steps">
+            <li><strong>Least-Privilege Triage:</strong> Validate business justification, manager sign-off, and scope against Workday Security Group definitions before approving HR or Finance role assignments.</li>
+            <li><strong>Segregation of Duties (SoD):</strong> Audit cross-domain role combinations across HR and financial modules to prevent conflicting approval and transaction privileges.</li>
+            <li><strong>Lifecycle Hygiene:</strong> Run scheduled monthly access reviews and timely de-provisioning for transfers and separations to eliminate lingering permissions.</li>
+            <li><strong>Release Regression Testing:</strong> Execute pre-deployment security policy and business-process checks in Sandbox/Preview tenants ahead of bi-annual Workday releases.</li>
+          </ol>
+        </article>
 
-        <details name="case-studies">
-          <summary>Healthcare Identity Integrity &amp; HIPAA Proxy Access (Oracle Health / Okta SSO)</summary>
-          <div class="details-body">
-            <p><strong>Context:</strong> Maintaining clinical platform identity accuracy and regulated access across patient portals and mobile applications.</p>
-            <ul>
-              <li><strong>Identity Reconciliation:</strong> Investigated identity mapping discrepancies between Oracle Health (Cerner EHR) and Okta SSO, deduplicating profiles and executing 30+ weekly account merges.</li>
-              <li><strong>Regulated Delegation:</strong> Configured parent/guardian proxy access and role-based delegation for pediatric records in strict alignment with HIPAA privacy requirements.</li>
-              <li><strong>Cross-Team Escalation:</strong> Partnered with clinical IT engineering to resolve backend synchronization failures affecting real-time medical record and lab result visibility.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details name="case-studies">
-          <summary>Enterprise Provisioning, MFA &amp; Endpoint Security Hardening</summary>
-          <div class="details-body">
-            <p><strong>Context:</strong> Combining enterprise ITIL lifecycle operations with SMB security hardening and remote systems administration.</p>
-            <ul>
-              <li><strong>Lifecycle &amp; Authentication:</strong> Executed ITIL-aligned onboarding and refreshes covering Active Directory access requests, MFA enrollment, encryption certificates, and Jamf/MobileIron MDM compliance.</li>
-              <li><strong>Endpoint Hardening:</strong> Conducted software, hardware, and identity access audits across 150+ SMB workstations, introducing standardized patching and baseline controls that cut recurring support tickets by 35%.</li>
-            </ul>
-          </div>
-        </details>
+        <article class="playbook-card">
+          <p class="playbook-kicker">Clinical Portal Identity &middot; Healthcare (HIPAA)</p>
+          <h3>Cross-System Identity Reconciliation (Oracle Health &harr; Okta SSO)</h3>
+          <ol class="playbook-steps">
+            <li><strong>Mapping Drift Diagnosis:</strong> Isolate attribute mismatches and duplicate records between Oracle Health (Cerner EHR) patient portal profiles and Okta SSO authentication identities.</li>
+            <li><strong>Governed Account Merges:</strong> Verify demographic and clinical identifiers before deduplicating and merging records to maintain continuous medical history visibility.</li>
+            <li><strong>HIPAA Proxy &amp; Delegation:</strong> Administer documented parent/guardian proxy access for pediatric records under strict HIPAA privacy and authorization rules.</li>
+            <li><strong>Engineering Escalation:</strong> Reproduce backend data-sync failures and deliver structured diagnostic handoffs to clinical IT engineering teams.</li>
+          </ol>
+        </article>
       </div>
     </section>
 
     <section id="experience" class="section container" aria-labelledby="experience-heading">
       <div class="section-head">
-        <h2 id="experience-heading">Experience</h2>
+        <h2 id="experience-heading">Career Timeline</h2>
+        <p class="section-sub">Concise overview&mdash;see the <a href="assets/Alejandro_Brand_IAM_Resume.pdf" target="_blank" rel="noopener noreferrer">1-page PDF resume</a> for full metrics and details.</p>
       </div>
 
       <div class="timeline">
@@ -125,12 +109,11 @@
             </div>
             <p class="role-meta">Nov 2024 &ndash; Present &middot; Miami, FL</p>
           </div>
-          <ul class="role-list">
-            <li>Administer Workday Security groups, authorization policies, and Role-Based Access Control (RBAC) for faculty and staff, evaluating 50+ weekly user provisioning and access requests against Principle of Least Privilege standards.</li>
-            <li>Execute monthly identity lifecycle reviews, role updates, and de-provisioning across 200+ role assignments spanning HR and financial modules, mitigating unauthorized cross-domain access and supporting Segregation of Duties (SoD) compliance.</li>
-            <li>Serve as primary Tier 2 escalation point via ServiceNow ITSM for authentication, permission, and data visibility incidents, maintaining a 99.2% SLA compliance rate.</li>
-            <li>Support Workday tenant administration and bi-annual feature releases by executing sandbox security regression testing and validating access control configurations prior to production deployment.</li>
-          </ul>
+          <p class="role-summary">
+            Workday Security Administration and RBAC governance across HR and financial modules. Handle weekly provisioning
+            evaluations, monthly access reviews and de-provisioning, Tier 2 ServiceNow ITSM escalations, and bi-annual
+            Workday sandbox security regression testing.
+          </p>
         </article>
 
         <article class="role-card">
@@ -141,10 +124,10 @@
             </div>
             <p class="role-meta">Aug 2022 &ndash; Aug 2024 &middot; Miami, FL</p>
           </div>
-          <ul class="role-list">
-            <li>Conducted endpoint, software, and identity access audits across 150+ managed workstations for 15+ SMB clients, implementing standardized patching and security hardening protocols that reduced recurring support tickets by 35%.</li>
-            <li>Delivered Tier 2 remote systems administration and troubleshooting via RustDesk, resolving critical OS failures, user access issues, and connectivity disruptions.</li>
-          </ul>
+          <p class="role-summary">
+            Contracted Tier 2 systems administration and security hygiene for 15+ SMB clients. Conducted workstation and
+            identity access audits across 150+ endpoints, deploying standardized patching and baseline hardening.
+          </p>
         </article>
 
         <article class="role-card">
@@ -155,11 +138,11 @@
             </div>
             <p class="role-meta">Sep 2021 &ndash; Aug 2022 &middot; Miami, FL</p>
           </div>
-          <ul class="role-list">
-            <li>Maintained identity integrity and access reliability across Oracle Health (Cerner EHR) and Okta SSO by troubleshooting identity mapping discrepancies, deduplicating patient profiles, and executing 30+ weekly account merges.</li>
-            <li>Administered role-based delegation and proxy access controls for pediatric medical records, enforcing strict HIPAA privacy and healthcare data governance standards.</li>
-            <li>Partnered with clinical IT engineering teams to resolve backend data synchronization and record visibility incidents across patient portals and clinical mobile apps (45+ weekly ServiceNow escalations).</li>
-          </ul>
+          <p class="role-summary">
+            Patient-portal and clinical mobile app Tier 2 escalation lead. Maintained identity integrity across Oracle Health
+            (Cerner EHR) and Okta SSO, administered HIPAA-compliant pediatric proxy delegation, and partnered with clinical
+            IT engineering on backend data synchronization issues.
+          </p>
         </article>
 
         <article class="role-card">
@@ -170,18 +153,17 @@
             </div>
             <p class="role-meta">Apr 2018 &ndash; Aug 2021 &middot; Miami, FL</p>
           </div>
-          <ul class="role-list">
-            <li>Executed ITIL-aligned user provisioning and hardware onboarding/refreshes, supporting Active Directory access requests, Multi-Factor Authentication (MFA) enrollment, encryption certificates, and MobileIron/Jamf MDM compliance.</li>
-            <li>Troubleshot enterprise SSO, M365/Exchange authentication, and macOS/Windows escalations via LogMeIn Rescue, reducing average end-user downtime by 25%.</li>
-            <li>Delivered bilingual (English/Spanish) Tier 1 enterprise IT support via ServiceNow, Avaya, and Bold360, resolving 60+ weekly incidents while consistently meeting SLA targets.</li>
-          </ul>
+          <p class="role-summary">
+            Bilingual (English/Spanish) enterprise ITIL support via ServiceNow. Executed Active Directory access provisioning,
+            MFA enrollment, encryption certificates, SSO/M365 authentication troubleshooting, and Jamf/MobileIron MDM compliance.
+          </p>
         </article>
       </div>
     </section>
 
     <section id="skills" class="section container" aria-labelledby="skills-heading">
       <div class="section-head">
-        <h2 id="skills-heading">Technical Skills</h2>
+        <h2 id="skills-heading">Core Capabilities</h2>
       </div>
       <div class="skills-grid">
         <article class="skill-card">
@@ -189,10 +171,10 @@
           <ul class="tag-list">
             <li>Workday Security Administration</li>
             <li>RBAC</li>
-            <li>Least Privilege</li>
+            <li>Principle of Least Privilege</li>
             <li>Segregation of Duties (SoD)</li>
-            <li>Identity Lifecycle Management</li>
-            <li>User Provisioning &amp; Audits</li>
+            <li>Access Reviews &amp; De-provisioning</li>
+            <li>Identity Lifecycle Operations</li>
             <li>Okta SSO</li>
             <li>Active Directory</li>
             <li>MFA</li>
@@ -201,25 +183,14 @@
         </article>
 
         <article class="skill-card">
-          <h3>Healthcare &amp; Enterprise Platforms</h3>
+          <h3>Enterprise &amp; Healthcare Platforms</h3>
           <ul class="tag-list">
-            <li>Oracle Health (Cerner EHR)</li>
             <li>Workday HCM</li>
+            <li>Oracle Health (Cerner EHR)</li>
             <li>ServiceNow (ITSM)</li>
             <li>ITIL Framework</li>
-            <li>Microsoft 365 (Exchange)</li>
-          </ul>
-        </article>
-
-        <article class="skill-card">
-          <h3>Endpoints &amp; Remote Support</h3>
-          <ul class="tag-list">
-            <li>macOS</li>
-            <li>Windows 11</li>
-            <li>Jamf</li>
-            <li>MobileIron</li>
-            <li>LogMeIn Rescue</li>
-            <li>RustDesk</li>
+            <li>Microsoft 365 / Exchange</li>
+            <li>Jamf &amp; MobileIron MDM</li>
           </ul>
         </article>
       </div>
@@ -242,22 +213,31 @@
   <footer id="contact" class="site-footer">
     <div class="container footer-inner">
       <div>
-        <h2>Let&rsquo;s Connect</h2>
+        <h2>Contact</h2>
         <p class="footer-sub">Open to remote U.S. and Miami / Fort Lauderdale IAM, Workday Security, and Access Governance roles.</p>
+        <p class="footer-email"><a href="mailto:alexjbrand1@gmail.com">alexjbrand1@gmail.com</a></p>
       </div>
       <div class="footer-actions">
-        <a class="btn btn-primary" href="mailto:alexjbrand1@gmail.com">alexjbrand1@gmail.com</a>
-        <a class="btn btn-secondary" href="https://www.linkedin.com/in/alexjbrand/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn btn-secondary" href="https://github.com/alejandro-brand" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="btn btn-ghost" id="print-btn">Print / Save PDF</button>
+        <a class="btn btn-secondary" href="assets/Alejandro_Brand_IAM_Resume.pdf" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/alexjbrand/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
   </footer>
 
   <script>
-    const printBtn = document.getElementById("print-btn");
-    if (printBtn) {
-      printBtn.addEventListener("click", () => window.print());
+    const copyBtn = document.getElementById("copy-email-btn");
+    if (copyBtn && navigator.clipboard) {
+      copyBtn.addEventListener("click", async () => {
+        const email = copyBtn.dataset.email;
+        try {
+          await navigator.clipboard.writeText(email);
+          const original = copyBtn.textContent;
+          copyBtn.textContent = "Copied!";
+          setTimeout(() => { copyBtn.textContent = original; }, 1800);
+        } catch {
+          window.location.href = `mailto:${email}`;
+        }
+      });
     }
   </script>
 </body>

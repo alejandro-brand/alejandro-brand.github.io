@@ -86,7 +86,7 @@
     scroll-behavior: smooth;
   }
 
-  body, h1, h2, h3, p, ul, dl, dd, dt {
+  body, h1, h2, h3, p, ul, ol, dl, dd, dt {
     margin: 0;
   }
 
@@ -105,7 +105,7 @@
     text-underline-offset: 3px;
   }
 
-  :where(a, button, summary):focus-visible {
+  :where(a, button):focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
     border-radius: 4px;
@@ -119,12 +119,12 @@
   }
 
   .section {
-    padding-block: 2.75rem;
+    padding-block: 2.5rem;
     border-block-start: 1px solid var(--border);
   }
 
   .section-head {
-    margin-block-end: 1.5rem;
+    margin-block-end: 1.4rem;
   }
 
   .section-head h2 {
@@ -159,22 +159,23 @@
     inset-block-start: 1rem;
   }
 
-  /* Header */
+  /* Header (always accessible on desktop and mobile) */
   .site-header {
     position: sticky;
     inset-block-start: 0;
     z-index: 20;
-    background-color: color-mix(in srgb, var(--bg) 88%, transparent);
+    background-color: color-mix(in srgb, var(--bg) 90%, transparent);
     backdrop-filter: blur(10px);
     border-block-end: 1px solid var(--border);
   }
 
   .header-inner {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    padding-block: 0.85rem;
+    gap: 0.5rem 1.25rem;
+    padding-block: 0.8rem;
   }
 
   .brand {
@@ -187,8 +188,9 @@
 
   .nav-list {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 1.25rem;
+    gap: 1.15rem;
     list-style: none;
     padding: 0;
   }
@@ -196,7 +198,7 @@
   .nav-list a {
     color: var(--text-muted);
     text-decoration: none;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: 500;
   }
 
@@ -210,7 +212,7 @@
     align-items: center;
     justify-content: center;
     padding-block: 0.6rem;
-    padding-inline: 1.05rem;
+    padding-inline: 1.1rem;
     border-radius: var(--radius-sm);
     font-size: 0.92rem;
     font-weight: 600;
@@ -219,12 +221,6 @@
     cursor: pointer;
     border: 1px solid transparent;
     transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-  }
-
-  .btn-sm {
-    padding-block: 0.42rem;
-    padding-inline: 0.8rem;
-    font-size: 0.85rem;
   }
 
   .btn-primary {
@@ -259,19 +255,19 @@
 
   /* Hero */
   .hero {
-    padding-block: 3.5rem 2.25rem;
+    padding-block: 3.25rem 2rem;
   }
 
   .eyebrow {
     display: inline-block;
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     font-weight: 600;
     color: var(--accent);
     background-color: var(--tag-bg);
     padding-block: 0.25rem;
     padding-inline: 0.7rem;
     border-radius: 999px;
-    margin-block-end: 1rem;
+    margin-block-end: 0.95rem;
   }
 
   .hero h1 {
@@ -282,115 +278,118 @@
   }
 
   .hero-role {
-    margin-block-start: 0.5rem;
+    margin-block-start: 0.45rem;
     font-size: clamp(1.1rem, 2.2vw, 1.35rem);
     font-weight: 600;
     color: var(--accent);
   }
 
   .hero-summary {
-    margin-block-start: 1rem;
+    margin-block-start: 0.95rem;
     max-inline-size: 46rem;
     color: var(--text-muted);
-    font-size: 1.02rem;
+    font-size: 1rem;
   }
 
   .hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.65rem;
-    margin-block-start: 1.6rem;
+    margin-block-start: 1.5rem;
   }
 
-  /* Metrics */
-  .metrics {
-    padding-block-end: 2.5rem;
+  /* Core Focus Highlights */
+  .highlights {
+    padding-block-end: 2.25rem;
   }
 
-  .metrics-grid {
+  .highlights-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
-    gap: 0.85rem;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 0.9rem;
   }
 
-  .metric-card {
-    display: flex;
-    flex-direction: column-reverse;
-    padding: 1rem 1.15rem;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-  }
-
-  .metric-card dd {
-    font-size: 1.5rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: var(--accent);
-  }
-
-  .metric-card dt {
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    margin-block-start: 0.15rem;
-  }
-
-  /* Native Accordions (Case Studies) */
-  .accordion-group {
+  .highlight-card {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
-  }
-
-  details {
+    padding: 1.05rem 1.2rem;
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    overflow: hidden;
   }
 
-  details[open] {
-    border-color: var(--accent);
-  }
-
-  summary {
-    padding: 1rem 1.25rem;
+  .highlight-card dt {
+    font-size: 0.82rem;
     font-weight: 600;
-    font-size: 1rem;
-    color: var(--text);
-    cursor: pointer;
-    list-style-position: outside;
-    margin-inline-start: 0.25rem;
-  }
-
-  summary:hover {
-    color: var(--accent);
-  }
-
-  .details-body {
-    padding: 0 1.25rem 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
     color: var(--text-muted);
-    font-size: 0.95rem;
-    border-block-start: 1px solid var(--border);
-    padding-block-start: 0.9rem;
   }
 
-  .details-body p {
-    margin-block-end: 0.6rem;
+  .highlight-card dd {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--accent);
+    margin-block-start: 0.2rem;
   }
 
-  .details-body ul {
-    padding-inline-start: 1.25rem;
+  .highlight-note {
+    margin-block-start: 0.35rem;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+  }
+
+  /* Operational Playbooks */
+  .playbook-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 1.1rem;
+  }
+
+  .playbook-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.3rem 1.4rem;
+  }
+
+  .playbook-kicker {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+    margin-block-end: 0.35rem;
+  }
+
+  .playbook-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.3;
+  }
+
+  .playbook-steps {
+    margin-block-start: 0.95rem;
+    padding-inline-start: 1.2rem;
     display: flex;
     flex-direction: column;
-    gap: 0.45rem;
+    gap: 0.55rem;
+    font-size: 0.92rem;
+    color: var(--text-muted);
   }
 
-  /* Experience Timeline */
+  .playbook-steps strong {
+    color: var(--text);
+  }
+
+  /* Career Timeline */
   .timeline {
     display: flex;
     flex-direction: column;
-    gap: 1.1rem;
+    gap: 0.9rem;
   }
 
   .role-card,
@@ -399,7 +398,7 @@
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    padding: 1.25rem 1.35rem;
+    padding: 1.15rem 1.3rem;
   }
 
   .role-header,
@@ -408,42 +407,39 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    gap: 0.5rem 1rem;
+    gap: 0.35rem 1rem;
   }
 
   .role-header h3,
   .edu-card h3 {
-    font-size: 1.05rem;
+    font-size: 1.02rem;
     font-weight: 700;
     color: var(--text);
   }
 
   .role-company {
-    font-size: 0.95rem;
+    font-size: 0.93rem;
     font-weight: 600;
     color: var(--accent);
     margin-block-start: 0.1rem;
   }
 
   .role-meta {
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     color: var(--text-muted);
   }
 
-  .role-list {
-    margin-block-start: 0.85rem;
-    padding-inline-start: 1.2rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.45rem;
+  .role-summary {
+    margin-block-start: 0.65rem;
     color: var(--text-muted);
-    font-size: 0.95rem;
+    font-size: 0.93rem;
+    line-height: 1.55;
   }
 
   /* Skills */
   .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
     gap: 1rem;
   }
 
@@ -451,7 +447,7 @@
     font-size: 0.98rem;
     font-weight: 700;
     color: var(--text);
-    margin-block-end: 0.8rem;
+    margin-block-end: 0.75rem;
   }
 
   .tag-list {
@@ -476,8 +472,8 @@
   .site-footer {
     border-block-start: 1px solid var(--border);
     background-color: var(--surface);
-    padding-block: 2.25rem;
-    margin-block-start: 1rem;
+    padding-block: 2rem;
+    margin-block-start: 0.75rem;
   }
 
   .footer-inner {
@@ -489,14 +485,20 @@
   }
 
   .footer-inner h2 {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     color: var(--text);
   }
 
   .footer-sub {
     color: var(--text-muted);
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     margin-block-start: 0.25rem;
+  }
+
+  .footer-email {
+    margin-block-start: 0.35rem;
+    font-size: 0.95rem;
+    font-weight: 600;
   }
 
   .footer-actions {
@@ -505,37 +507,19 @@
     gap: 0.65rem;
   }
 
-  @media (max-width: 640px) {
-    .nav-list {
-      display: none;
+  @media (max-width: 600px) {
+    .header-inner {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.45rem;
     }
-  }
 
-  @media print {
-    :root {
-      color-scheme: light;
+    .nav-list {
+      gap: 0.95rem;
     }
-    .site-header,
-    .hero-actions,
-    .footer-actions,
-    .skip-link {
-      display: none;
-    }
-    body {
-      background: #ffffff;
-      color: #000000;
-      font-size: 9.5pt;
-    }
-    .section {
-      padding-block: 0.8rem;
-    }
-    .role-card,
-    .skill-card,
-    .edu-card,
-    details {
-      border: none;
-      padding: 0.4rem 0;
-      break-inside: avoid;
+
+    .hero {
+      padding-block: 2.25rem 1.75rem;
     }
   }
 }
