@@ -125,12 +125,36 @@
     padding-block: 0.8rem;
   }
 
+  .brand-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.45rem;
+  }
+
   .brand {
     font-weight: 700;
     font-size: 1rem;
     color: var(--text);
     text-decoration: none;
     letter-spacing: -0.01em;
+  }
+
+  .brand-sep,
+  .brand-meta {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+
+  .brand-email {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+
+  .brand-email:hover {
+    color: var(--text);
+    text-decoration: underline;
   }
 
   .nav-list {
